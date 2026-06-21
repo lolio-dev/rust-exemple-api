@@ -1,0 +1,22 @@
+[package]
+name    = "api"
+version = "0.1.0"
+edition = "2021"
+
+[[bin]]
+name = "api"
+path = "src/main.rs"
+
+[dependencies]
+domain = { path = "../domain" }
+infra  = { path = "../infra" }
+shared = { path = "../shared" }
+tokio  = { workspace = true }
+axum   = { workspace = true }
+anyhow = { workspace = true }
+uuid = "1.23.1"
+dotenvy = "0.15"
+serde_json = { workspace = true }
+chrono = { workspace = true }
+serde = { workspace = true }
+validator = { workspace = true }
